@@ -10,7 +10,7 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
 // Waitlist form.
 // The Framer site posted to Framer's own form backend, which cannot be copied.
 // Signups are emailed through FormSubmit (free). Replace the address in the URL with the random alias FormSubmit gives after activation to keep the email out of the public source.
-var WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/mg2007311@gmail.com';
+var WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/f2a465d4f19416f22e8612b1512eb151';
 var form = document.getElementById('waitlist-form');
 var msg = document.getElementById('wl-msg');
 form.addEventListener('submit', function (e) {
