@@ -79,6 +79,7 @@ h2{font-weight:500;font-size:48px;line-height:52.8px;letter-spacing:-1px;text-al
 .fine{margin-top:17px;font:500 11px/11px Tomorrow,sans-serif;letter-spacing:1.1px;color:#5b6470;text-align:center}
 /* tablet */
 @media (max-width:1199.98px){
+  .tech video{max-width:100%;height:auto}
   .card{flex:none;width:250px}
   .prod-imgs{width:362px}
   .prod-row{gap:55px;justify-content:flex-start}
@@ -106,6 +107,10 @@ h2{font-weight:500;font-size:48px;line-height:52.8px;letter-spacing:-1px;text-al
   .prod-copy{width:100%;flex:none}
   .prod-copy h2{font-size:40px;line-height:45.2px}
   .tech video{width:100%;height:160px}
+}
+/* keep the demo video frame whole from 768 up; the 160px strip still applies below that */
+@media (min-width:768px) and (max-width:809.98px){
+  .tech video{max-width:100%;height:auto}
 }
 /* Framer sets text-wrap: balance on headings and lead paragraphs */
 h1,h2,.hero .lead,.waitlist .lead,.prod-copy .lead,.join .lead{text-wrap:balance}
